@@ -2,8 +2,7 @@ from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 
 from HaruKong_Back.deps import get_db
-from HaruKong_Back.models.plan import Plan
-from HaruKong_Back.models.record import Record
+from models import Plan, Record
 from HaruKong_Back.auth import get_current_user
 
 router = APIRouter()
